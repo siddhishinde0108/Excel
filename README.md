@@ -24,7 +24,7 @@ to understand customer behavior, product performance, and revenue trends.
 - Dashboard Screenshots
 
 # 📷 Dashboard Preview
-[Dashboard]  = ("C:\Users\siddhi\OneDrive\Pictures\Screenshots\Screenshot 2025-11-21 081239.png")
+[Dashboard]  = ("C:\Users\siddhi\OneDrive\Pictures\Screenshots\Excel-Blinkit-Sales-Analysis.png")
 
 # 👩‍💻 Created by
 Siddhi Shinde
